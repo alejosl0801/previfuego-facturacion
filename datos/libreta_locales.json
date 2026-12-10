@@ -1680,7 +1680,7 @@
       },
       {
         "tipo": "CO2",
-        "cap": "5 LBS"
+        "cap": "10 LBS"
       },
       {
         "tipo": "PQS",
@@ -2812,7 +2812,7 @@
         "cap": "5 LBS"
       },
       {
-        "tipo": "CO2",
+        "tipo": "PQS",
         "cap": "10 LBS"
       }
     ]
@@ -3939,11 +3939,11 @@
     "mes": "SEPTIEMBRE",
     "extintores": [
       {
-        "tipo": "CO2",
+        "tipo": "PQS",
         "cap": "10 LBS"
       },
       {
-        "tipo": "PQS",
+        "tipo": "CO2",
         "cap": "5 LBS"
       }
     ]
