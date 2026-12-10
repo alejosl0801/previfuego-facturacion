@@ -418,10 +418,6 @@
       {
         "tipo": "TIPO K",
         "cap": "2.5 GLS"
-      },
-      {
-        "tipo": "PQS",
-        "cap": "5 LBS"
       }
     ]
   },
@@ -854,10 +850,6 @@
       },
       {
         "tipo": "PQS",
-        "cap": "5 LBS"
-      },
-      {
-        "tipo": "PQS",
         "cap": "10 LBS"
       }
     ]
@@ -1133,10 +1125,6 @@
         "cap": "5 LBS"
       },
       {
-        "tipo": "PQS",
-        "cap": "5 LBS"
-      },
-      {
         "tipo": "TIPO K",
         "cap": "2.5 GLS"
       },
@@ -1296,7 +1284,7 @@
   },
   {
     "codigo": "K094",
-    "nombre": "KFC - OUTLET DURAN",
+    "nombre": "KFC - SHOPPING DURAN",
     "direccion": "AUTOPISTA DURAN BOLICHE PASEO SHOPPING DURAN",
     "email": "kfck94@kfc.com.ec",
     "mes": "MARZO",
@@ -2989,10 +2977,6 @@
       {
         "tipo": "PQS",
         "cap": "10 LBS"
-      },
-      {
-        "tipo": "PQS",
-        "cap": "5 LBS"
       }
     ]
   },
@@ -5397,6 +5381,74 @@
       {
         "tipo": "PQS",
         "cap": "10 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "H023",
+    "nombre": "HELADERIAS - TERMINAL TERR GYQ",
+    "direccion": "AV BENJAMIN ROSALES Y JAIME ROLDOS AGUILERA TERMINAL TERRESTRE DE GUAYAQUIL",
+    "email": "kfck87@kfc.com.ec",
+    "mes": "ENERO",
+    "extintores": [
+      {
+        "tipo": "PQS",
+        "cap": "5 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "H046",
+    "nombre": "HELADERIAS - POINT FORTIN",
+    "direccion": "INMACONSA VIA PERIMETRAL S/N",
+    "email": "kfck92@kfc.com.ec",
+    "mes": "JULIO",
+    "extintores": [
+      {
+        "tipo": "PQS",
+        "cap": "5 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "H053",
+    "nombre": "HELADERIAS - HELAD TERMINAL TERRESTRE MACHALA",
+    "direccion": "Via a la Ferroviaria",
+    "email": "kfck148@kfc.com.ec",
+    "mes": "FEBRERO",
+    "extintores": [
+      {
+        "tipo": "PQS",
+        "cap": "5 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "K198",
+    "nombre": "KFC - HIPERMARKET PEDRO MENENDEZ",
+    "direccion": "",
+    "email": "",
+    "mes": "JULIO",
+    "extintores": [
+      {
+        "tipo": "CO2",
+        "cap": "50 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
       }
     ]
   }
