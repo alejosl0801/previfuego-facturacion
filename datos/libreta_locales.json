@@ -2426,12 +2426,16 @@
         "cap": "50 LBS"
       },
       {
-        "tipo": "CO2",
-        "cap": "10 LBS"
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
       },
       {
-        "tipo": "CO2",
-        "cap": "10 LBS"
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
       },
       {
         "tipo": "PQS",
@@ -2439,6 +2443,14 @@
       },
       {
         "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
         "cap": "10 LBS"
       }
     ]
@@ -3220,7 +3232,7 @@
     "mes": "JULIO",
     "extintores": [
       {
-        "tipo": "CO2",
+        "tipo": "PQS",
         "cap": "10 LBS"
       }
     ]
