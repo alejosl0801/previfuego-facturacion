@@ -5,7 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-  <meta name="app-version" content="3.10">
+  <meta name="app-version" content="3.11">
 <script>
 // Mata cualquier Service Worker/caché vieja registrada por versiones anteriores
 // de la app, y fuerza una recarga desde red (evita quedarse pegado en un modelo viejo).
@@ -585,6 +585,9 @@
               <option value="DICIEMBRE">Diciembre</option>
             </select>
           </div>
+          <div class="form-group" style="justify-content:flex-end">
+            <label style="display:flex;align-items:center;gap:8px;font-weight:600;cursor:pointer"><input type="checkbox" id="libCerrado" style="width:auto" /> Local cerrado</label>
+          </div>
         </div>
         <label style="margin-bottom:6px;display:block">Extintores</label>
         <div id="libExtList"></div>
@@ -1040,10 +1043,12 @@ function renderLibreta() {
     const mesLbl = l.mes
       ? `<span style="font-size:11px;color:#8e44ad;font-weight:600;white-space:nowrap">${esc(l.mes)}</span>`
       : `<span style="font-size:11px;color:#bbb;white-space:nowrap">SIN MES</span>`;
+    const cerradoTag = l.cerrado ? `<span style="font-size:11px;font-weight:700;color:#fff;background:#7f8c8d;border-radius:4px;padding:1px 6px;white-space:nowrap">CERRADO</span>` : '';
     return `
-      <div class="local-card">
+      <div class="local-card" style="${l.cerrado ? 'opacity:.55;filter:grayscale(1)' : ''}">
         <div class="local-card-header">
           <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:0;overflow:hidden">
+            ${cerradoTag}
             <strong style="white-space:nowrap">${esc(l.codigo)}</strong>
             <span style="font-size:12px;color:#444;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(l.nombre)}</span>
             ${mesLbl}
@@ -1092,6 +1097,7 @@ function libretaNuevo() {
   document.getElementById('libDireccion').value = '';
   document.getElementById('libEmail').value = '';
   document.getElementById('libMes').value = '';
+  document.getElementById('libCerrado').checked = false;
   document.getElementById('libExtList').innerHTML = '';
   libAddExtintor();
   document.getElementById('libFormStatus').innerHTML = '';
@@ -1110,6 +1116,7 @@ function libretaEditar(codigo) {
   document.getElementById('libDireccion').value = l.direccion || '';
   document.getElementById('libEmail').value = l.email || '';
   document.getElementById('libMes').value = l.mes || '';
+  document.getElementById('libCerrado').checked = !!l.cerrado;
   document.getElementById('libExtList').innerHTML = '';
   (l.extintores || []).forEach(e => libAddExtintor(e.tipo, e.cap));
   if (!(l.extintores || []).length) libAddExtintor();
@@ -1148,6 +1155,7 @@ function guardarLocalForm() {
     cap: (r.querySelector('.lib-ext-cap').value || '').trim()
   })).filter(e => e.cap);
   const local = { codigo, nombre, direccion, email, mes, extintores };
+  if (document.getElementById('libCerrado').checked) local.cerrado = true;
   if (editCodigo) {
     const idx = libretaLocales.findIndex(l => l.codigo === editCodigo);
     if (idx >= 0) libretaLocales[idx] = local; else libretaLocales.push(local);
@@ -1299,6 +1307,8 @@ function marcarPendiente(codigo) {
     return;
   }
 
+  const cerrados = locales.filter(l => l.cerrado);
+  locales = locales.filter(l => !l.cerrado);
   const pend = locales.filter(l => !isVisitado(l.codigo));
   const vis  = locales.filter(l => isVisitado(l.codigo));
 
@@ -1377,6 +1387,22 @@ function marcarPendiente(codigo) {
       </div>`;
   }
 
+  function cardCerrado(l) {
+    const mesLbl = l.mes ? `<span class="mes-pill">${esc(l.mes)}</span>` : '';
+    return `
+      <div class="local-card" style="opacity:.55;filter:grayscale(1)">
+        <div class="local-card-header">
+          <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:0;overflow:hidden">
+            <span>⚫</span>
+            <strong style="white-space:nowrap">${esc(l.codigo)}</strong>
+            <span style="font-size:12px;color:#444;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(l.nombre)}</span>
+            ${mesLbl}
+          </div>
+          <span style="font-size:11px;font-weight:700;color:#fff;background:#7f8c8d;border-radius:4px;padding:2px 8px;white-space:nowrap">CERRADO</span>
+        </div>
+      </div>`;
+  }
+
   let html = '';
   if (!pend.length && vis.length) {
     // Todos los locales del filtro ya fueron visitados: celebración
@@ -1394,6 +1420,10 @@ function marcarPendiente(codigo) {
   if (vis.length) {
     html += `<div style="font-size:12px;font-weight:700;color:#27ae60;text-transform:uppercase;letter-spacing:0.5px;padding:6px 4px;margin:12px 0 4px;border-bottom:2px solid #27ae60">✅ VISITADOS (${vis.length})</div>`;
     html += vis.map(card).join('');
+  }
+  if (cerrados.length) {
+    html += `<div style="font-size:12px;font-weight:700;color:#7f8c8d;text-transform:uppercase;letter-spacing:0.5px;padding:6px 4px;margin:12px 0 4px;border-bottom:2px solid #7f8c8d">⚫ CERRADOS (${cerrados.length})</div>`;
+    html += cerrados.map(cardCerrado).join('');
   }
   cont.innerHTML = html;
 }
