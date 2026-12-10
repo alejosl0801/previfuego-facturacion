@@ -3259,6 +3259,10 @@
       {
         "tipo": "PQS",
         "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
       }
     ]
   },
