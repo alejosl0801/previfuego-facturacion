@@ -3459,7 +3459,8 @@
         "tipo": "CO2",
         "cap": "50 LBS"
       }
-    ]
+    ],
+    "cerrado": true
   },
   {
     "codigo": "E007",
