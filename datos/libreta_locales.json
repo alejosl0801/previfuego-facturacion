@@ -99,7 +99,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "CO2",
@@ -578,7 +578,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "CO2",
@@ -2584,7 +2584,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "CO2",
@@ -3234,7 +3234,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "CO2",
@@ -3774,6 +3774,10 @@
       {
         "tipo": "PQS",
         "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
       }
     ]
   },
@@ -4323,8 +4327,8 @@
         "cap": "10 LBS"
       },
       {
-        "tipo": "PQS",
-        "cap": "5 LBS"
+        "tipo": "CO2",
+        "cap": "10 LBS"
       }
     ]
   },
@@ -5488,6 +5492,19 @@
       {
         "tipo": "CO2",
         "cap": "5 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "H065",
+    "nombre": "HELADERIAS - GRAN PIAZZA MACHALA",
+    "direccion": "GRAN PIAZZA MACHALA",
+    "email": "kfck180@kfc.com.ec",
+    "mes": "NOVIEMBRE",
+    "extintores": [
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
       }
     ]
   }
