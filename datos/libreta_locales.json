@@ -1295,10 +1295,6 @@
       },
       {
         "tipo": "CO2",
-        "cap": "10 LBS"
-      },
-      {
-        "tipo": "CO2",
         "cap": "5 LBS"
       },
       {
@@ -1316,23 +1312,31 @@
     "nombre": "KFC - SUPER AKI SAN EDUARDO",
     "direccion": "Av.Jose Rodriguez Bonin y Av. Barcelona",
     "email": "kfck145@kfc.com.ec",
-    "mes": "MARZO",
+    "mes": "DICIEMBRE",
     "extintores": [
       {
         "tipo": "CO2",
         "cap": "50 LBS"
       },
       {
-        "tipo": "CO2",
-        "cap": "5 LBS"
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
       },
       {
         "tipo": "CO2",
-        "cap": "5 LBS"
+        "cap": "10 LBS"
       },
       {
         "tipo": "CO2",
-        "cap": "5 LBS"
+        "cap": "10 LBS"
       },
       {
         "tipo": "PQS",
@@ -1340,15 +1344,7 @@
       },
       {
         "tipo": "PQS",
-        "cap": "10 LBS"
-      },
-      {
-        "tipo": "PQS",
-        "cap": "10 LBS"
-      },
-      {
-        "tipo": "TIPO K",
-        "cap": "2.5 GLS"
+        "cap": "20 LBS"
       }
     ]
   },
@@ -5449,6 +5445,40 @@
       {
         "tipo": "PQS",
         "cap": "20 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "H022",
+    "nombre": "HELADERIAS - SHOPPING DURAN",
+    "direccion": "AUTOPISTA DURAN BOLICHE PASEO SHOPPING DURAN",
+    "email": "kfck94@kfc.com.ec",
+    "mes": "MARZO",
+    "extintores": [
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      }
+    ]
+  },
+  {
+    "codigo": "V101",
+    "nombre": "JUAN VALDEZ - ISORA PLAZA GYE",
+    "direccion": "",
+    "email": "",
+    "mes": "NOVIEMBRE",
+    "extintores": [
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "5 LBS"
       }
     ]
   }
