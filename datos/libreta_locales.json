@@ -2559,7 +2559,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "PQS",
@@ -2568,6 +2568,10 @@
       {
         "tipo": "PQS",
         "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
       }
     ]
   },
@@ -2856,7 +2860,7 @@
     "extintores": [
       {
         "tipo": "CO2",
-        "cap": "75 LBS"
+        "cap": "50 LBS"
       },
       {
         "tipo": "CO2",
@@ -3563,7 +3567,7 @@
   },
   {
     "codigo": "K021",
-    "nombre": "KFC - MALL EL SOL",
+    "nombre": "KFC - MALL DEL SOL",
     "direccion": "AV. CONSTITUCION SN, C.C. MALL DEL SOL, PATIO DE COMIDAS",
     "email": "kfck21@kfc.com.ec",
     "mes": "AGOSTO",
@@ -3587,6 +3591,10 @@
       {
         "tipo": "CO2",
         "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
       }
     ]
   },
