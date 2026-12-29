@@ -5523,5 +5523,103 @@
         "cap": "10 LBS"
       }
     ]
+  },
+  {
+    "codigo": "K199",
+    "nombre": "KFC - 9 DE OCTUBRE NUEVO",
+    "direccion": "",
+    "email": "",
+    "mes": "DICIEMBRE",
+    "extintores": [
+      {
+        "tipo": "CO2",
+        "cap": "50 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "50 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
+      }
+    ]
+  },
+  {
+    "codigo": "K200",
+    "nombre": "KFC - NARANJAL",
+    "direccion": "",
+    "email": "",
+    "mes": "DICIEMBRE",
+    "extintores": [
+      {
+        "tipo": "CO2",
+        "cap": "50 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "CO2",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "20 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "PQS",
+        "cap": "10 LBS"
+      },
+      {
+        "tipo": "TIPO K",
+        "cap": "2.5 GLS"
+      }
+    ]
   }
 ]
